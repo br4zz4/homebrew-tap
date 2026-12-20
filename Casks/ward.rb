@@ -5,25 +5,25 @@ cask "ward" do
                    args: ["-dr", "com.apple.quarantine", staged_path.to_s]
   end
 
-  version "0.11.0"
+  version "0.11.1"
 
   on_macos do
     on_arm do
-      sha256 "ae5c5c89f77c9d48e9f41be6f07ea6e3d8e5231ccfa978e9dcd4eb2933c0931e"
+      sha256 "b692e3005b9c3f32f76778f20788b47892fbd3b44d12d252c00b2a77a26c055b"
       url "https://github.com/br4zz4/ward/releases/download/v#{version}/ward_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a7f42961cff09541ab5c81770c7302ebcb2d21d1f8a4a87c2cd170786d0c60fc"
+      sha256 "91626b6f9b4bebcf727dd20b0b83de54fcfab56cd335fbea0c410176c1af49be"
       url "https://github.com/br4zz4/ward/releases/download/v#{version}/ward_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "0df26b19d2607ee71d7f9a4d51a98e70cab5c12cce0911230310fe0a82e04b64"
+      sha256 "7544dff3108878a8db5c10b336d650495f50a550da972e64564f4364108b224c"
       url "https://github.com/br4zz4/ward/releases/download/v#{version}/ward_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "35a56a8386364224ca88452c397d5e0d88c48a2d383ce01741c113924e1234b6"
+      sha256 "8634f3ae24e3a5dba720f1b2ddfcd15fd2460a85b786a24f9c970d8914e46b0e"
       url "https://github.com/br4zz4/ward/releases/download/v#{version}/ward_linux_amd64.tar.gz"
     end
   end
